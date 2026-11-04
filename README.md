@@ -1,26 +1,26 @@
 # laurencewong.github.io
 
-TODO(repo-evals): one line. What it is and who it is for, in words a stranger would click.
+The source for Laurence Wong's GitHub Pages site at https://laurencewong.github.io. Right now it's the stock Jekyll starter from 2016, kept as a placeholder.
 
 ## Quickstart
 
-TODO(repo-evals): the one command or link to get going, and how long setup takes.
+Visit https://laurencewong.github.io. To run it locally, install Jekyll (`gem install jekyll`) and run `jekyll serve` from this folder, then open http://localhost:4000.
 
 ## How it works
 
-TODO(repo-evals): three steps, start to finish, in plain words.
+1. Pages and posts are markdown and HTML files (`index.html`, `about.md`, `_posts/`).
+2. GitHub Pages builds them with Jekyll, using the layouts in `_layouts/` and styles in `_sass/`.
+3. Every push to `master` publishes the site. There's no custom domain.
 
 ## Limitations
 
-TODO(repo-evals): what it does not do, stated honestly.
+- It's still the default starter: one sample post, the sample About page, and placeholder settings in `_config.yml`.
+- No real content has been published here yet.
 
 ## Privacy and data
 
-TODO(repo-evals): where your data goes, who can see it, what is stored and where.
+It's a static site. It has no analytics, cookies or forms, and it collects nothing. GitHub hosts it and keeps its own server logs.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
-
----
-<sub>Built with Claude. TODO(repo-evals): swap in the token count from the build ledger (repo_tokens.py badge). If it saved you time, you can help cover the tokens ([Sponsor](https://github.com/sponsors/laurencewong)).</sub>
+No license file yet. The theme comes from [jekyll-new](https://github.com/jglovier/jekyll-new).
