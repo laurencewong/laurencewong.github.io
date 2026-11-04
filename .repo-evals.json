@@ -1,0 +1,10 @@
+{
+  "standard": "Shared-repo standard",
+  "version": "1.0.0",
+  "tool": "repo-evals",
+  "graded_at": "2026-11-04",
+  "score_before_fix": 84.4,
+  "auto_fixed": [
+    "readme_exists"
+  ]
+}
